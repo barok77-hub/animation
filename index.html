@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animatiion learning page!!</title>
+    <style>
+      body{
+        padding: 200px;
+      }
+    
+      button {
+        height: 220px;
+        width: 260px;
+        background-color: blue;
+        border-style: none;
+        /* border-radius: 50%; */
+      }
+      div {
+        height: 400px;
+        width: 400px;
+        background-color: bisque;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      button:hover {
+        animation-name: spin;
+        animation-duration: 3s;
+        animation-timing-function: ease-out;
+        animation-delay: 1s;
+        animation-iteration-count: 1;
+        /* animation-direction: reverse; */
+        /* animation-fill-mode:forwards; */
+      }
+      @keyframes spin {
+        0% {
+        }
+        50% {
+          scale: 2;
+          transform: rotate(0);
+          border-radius: 0;
+
+        }
+        100% {
+          transform: rotate(360deg);
+          border-radius: 50%;
+          background-color: red;
+          scale: 2;
+        }
+      }
+    </style>
+  </head>
+  <body>
+      <div>
+        <button></button>
+      </div>
+  </body>
+</html>
+
+<!-- Names of animations in css
+1.spin
+2.slide-in
+3. -->
